@@ -1,1 +1,3 @@
-diagramme de swot:
+diagramme de swot: [[images/Capture.PNG]]
+
+
