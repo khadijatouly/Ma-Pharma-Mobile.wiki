@@ -1,1 +1,1 @@
-Wire fraaming
+Wireframing
